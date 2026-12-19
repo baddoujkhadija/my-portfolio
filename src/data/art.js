@@ -1,5 +1,6 @@
 export const art = {
   fr: {
+    section: "Centre d'intérêt",
     title: "D'où vient mon intérêt pour la data ? De la peinture.",
     text: "Devant une toile comme devant un jeu de données, je commence par observer, puis je choisis ce qui mérite d'être vu. J'apporte ce regard artistique à vos données.",
     chartTitle: "Alors j'ai aussi analysé mon tableau",
@@ -8,6 +9,7 @@ export const art = {
   
   },
   en: {
+    section: "Personal interest",
     title: "Where does my interest in data come from? Painting.",
     text: "With a canvas or a dataset, I start by observing, then choose what deserves to be seen. I bring that artistic eye to your data.",
     chartTitle: "So I analysed my painting too",

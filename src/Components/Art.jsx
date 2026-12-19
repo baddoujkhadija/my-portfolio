@@ -98,7 +98,13 @@ function Art() {
       className="px-6 md:px-12 lg:px-20 pb-16 max-w-7xl mx-auto"
     >
       {/* Ligne de séparation */}
-      <div className="border-t border-[#D7D7CF] mb-8" />
+      <div className="border-t border-[#D7D7CF] mb-6" />
+
+<Reveal className="mb-8">
+  <h2 className="text-3xl md:text-4xl font-bold tracking-[-0.03em] text-[#18372B]">
+    {text.section}
+  </h2>
+</Reveal>
 
       <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-[2fr_3fr] lg:gap-16">
         {/* Tableau */}
