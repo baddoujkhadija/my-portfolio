@@ -14,8 +14,8 @@ export const art = {
     text: "With a canvas or a dataset, I start by observing, then choose what deserves to be seen. I bring that artistic eye to your data.",
     chartTitle: "So I analysed my painting too",
     hint: "Pick a color to find it on the canvas.",
-    alt: "Painting by Khadija Baddouj: portrait of a woman with closed eyes, her face made of patches of color",
-    caption: "Painting by Khadija Baddouj",
+    alt: ": portrait of a woman with closed eyes, her face made of patches of color",
+    caption: "",
   },
 }
 
