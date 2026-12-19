@@ -8,6 +8,7 @@ import Papers from "./Components/Papers"
 import About from "./Components/About"
 import Education from "./Components/Education"
 import Skills from "./Components/Skills"
+import Art from "./Components/Art"
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <Certifications />
       <Projects />
       <Papers />
+      <Art />
       
       
     </main>
