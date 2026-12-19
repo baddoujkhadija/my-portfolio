@@ -5,7 +5,7 @@ export const art = {
     chartTitle: "Alors j'ai aussi analysé mon tableau",
     hint: "Choisissez une couleur pour la retrouver sur la toile.",
     alt: "Peinture de Khadija Baddouj : portrait d'une femme aux yeux fermés, le visage composé de touches de couleurs",
-    caption: "Peinture de Khadija Baddouj",
+  
   },
   en: {
     title: "Where does my interest in data come from? Painting.",

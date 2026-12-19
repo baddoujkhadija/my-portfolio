@@ -86,18 +86,15 @@ export const conferences = [
     photos: [
       {
         src: "/conferences/srds-2023-1.jpg",
-        fr: "Khadija Baddouj devant l'affiche du symposium SRDS 2023",
-        en: "Khadija Baddouj next to the SRDS 2023 symposium banner",
+ 
       },
       {
         src: "/conferences/srds-2023-2.jpg",
-        fr: "Keynote sur la souveraineté numérique et le cloud",
-        en: "Keynote on digital sovereignty and cloud providers",
+      
       },
       {
         src: "/conferences/srds-2023-3.jpg",
-        fr: "Présentation sur la sécurité des grands modèles d'IA",
-        en: "Talk on the security of large AI models",
+
       },
     ],
   },
