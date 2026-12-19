@@ -5,7 +5,7 @@ export const art = {
     text: "Devant une toile comme devant un jeu de données, je commence par observer, puis je choisis ce qui mérite d'être vu. J'apporte ce regard artistique à vos données.",
     chartTitle: "Alors j'ai aussi analysé mon tableau",
     hint: "Choisissez une couleur pour la retrouver sur la toile.",
-    alt: "Peinture de Khadija Baddouj : portrait d'une femme aux yeux fermés, le visage composé de touches de couleurs",
+    alt: ": portrait d'une femme aux yeux fermés, le visage composé de touches de couleurs",
   
   },
   en: {
